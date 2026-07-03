@@ -1,0 +1,1128 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tridente Experience — Luxury Yacht Experiences in Cancún</title>
+    <meta
+      name="description"
+      content="Luxury yacht experiences in Cancún — weddings, proposals, bachelorette parties, romantic dinners & exclusive events on the Mexican Caribbean."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Anton&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Montserrat:wght@200;300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body class="is-loading">
+    <!-- Scroll progress bar -->
+    <div class="scroll-bar" id="scrollBar"></div>
+
+    <!-- Custom cursor -->
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-ring" id="cursorRing"></div>
+
+    <!-- Loader -->
+    <div class="loader" id="loader">
+      <div class="loader-inner">
+        <img src="imagen/logo.png" alt="Tridente" class="loader-emblem" />
+        <p class="loader-name">TRIDENTE EXPERIENCE</p>
+        <div class="loader-track">
+          <div class="loader-fill" id="loaderFill"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Nav -->
+    <nav class="nav" id="nav">
+      <a href="#home" class="nav-logo">
+        <img src="imagen/logo.png" alt="Tridente Experience" />
+        <div class="nav-wordmark">
+          <span>TRIDENTE</span>
+          <span>EXPERIENCE</span>
+        </div>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#experiences">Experiences</a></li>
+        <li><a href="#fleet">Fleet</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="#contact" class="nav-book">Book Now</a>
+      <button class="burger" id="burger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+
+    <!-- Mobile menu -->
+    <div class="mobile-menu" id="mobileMenu">
+      <ul>
+        <li><a href="#experiences">Experiences</a></li>
+        <li><a href="#fleet">Fleet</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="#contact" class="mobile-book">Book Your Experience →</a>
+    </div>
+
+    <!-- ═══════════ HERO ═══════════ -->
+    <section class="hero" id="home">
+      <!-- Sliding full-screen backgrounds -->
+      <div class="hero-slides">
+        <div class="hero-slide is-active">
+          <img src="imagen/heroe-1.jpg" alt="Luxury yacht in Caribbean" />
+        </div>
+        <div class="hero-slide">
+          <img src="imagen/heroe-2.png" alt="Sunset on yacht deck" />
+        </div>
+        <div class="hero-slide">
+          <img src="imagen/heroe-3.png" alt="Celebration at sea" />
+        </div>
+      </div>
+      <div class="hero-veil"></div>
+
+      <div class="hero-content">
+        <div class="hero-badge reveal-fade">
+          <span></span>Cancún · Caribbean · Luxury<span></span>
+        </div>
+        <div class="hero-emblem reveal-up">
+          <img src="imagen/logo.png" alt="Tridente" />
+        </div>
+        <h1 class="hero-title reveal-up">
+          <span class="title-main">TRIDENTE</span>
+          <span class="title-sub">EXPERIENCE</span>
+        </h1>
+        <div class="hero-rule reveal-fade">
+          <span></span><i>◈</i><span></span>
+        </div>
+        <p class="hero-tagline reveal-up">
+          Every moment crafted. Every detail perfected.
+        </p>
+        <p class="hero-desc reveal-up">
+          Luxury yacht experiences for weddings, proposals, celebrations &amp;
+          private events<br />
+          in the turquoise waters of the Mexican Caribbean
+        </p>
+        <div class="hero-actions reveal-up">
+          <a href="#contact" class="btn-gold">Book Your Experience</a>
+          <a href="#experiences" class="btn-outline">Explore Experiences</a>
+        </div>
+      </div>
+
+      <!-- Slide progress indicators -->
+      <div class="hero-slide-dots">
+        <button
+          class="hs-dot is-active"
+          data-idx="0"
+          aria-label="Slide 1"
+        ></button>
+        <button class="hs-dot" data-idx="1" aria-label="Slide 2"></button>
+        <button class="hs-dot" data-idx="2" aria-label="Slide 3"></button>
+      </div>
+
+      <div class="hero-scroll">
+        <span>Scroll</span>
+        <div class="scroll-line"><div class="scroll-dot"></div></div>
+      </div>
+    </section>
+
+    <!-- ═══════════ PILLARS ═══════════ -->
+    <section class="pillars">
+      <div class="pillars-grid">
+        <div class="pillar reveal-up">
+          <div class="pillar-icon">
+            <svg
+              viewBox="0 0 36 42"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.4"
+              stroke-linecap="round"
+            >
+              <path d="M18 4 L18 38" />
+              <path d="M10 4 C10 10 7 14 7 14 C9 14 11 16 11 20" />
+              <path d="M26 4 C26 10 29 14 29 14 C27 14 25 16 25 20" />
+              <path d="M7 10 L10 7 M29 10 L26 7" />
+              <ellipse cx="18" cy="36" rx="4" ry="2" />
+            </svg>
+          </div>
+          <h3>Luxury Fleet</h3>
+          <p>
+            Premium yachts designed for comfort, elegance and extraordinary
+            experiences on the sea
+          </p>
+        </div>
+        <div class="pillar reveal-up" data-delay="1">
+          <div class="pillar-icon">
+            <svg
+              viewBox="0 0 44 28"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.4"
+              stroke-linecap="round"
+            >
+              <path
+                d="M2 18 C7 13 12 22 17 18 C22 13 27 22 32 18 C37 13 42 22 42 18"
+              />
+              <path
+                d="M2 10 C7 5 12 14 17 10 C22 5 27 14 32 10 C37 5 42 14 42 10"
+              />
+            </svg>
+          </div>
+          <h3>Premium Service</h3>
+          <p>
+            A dedicated crew committed to exceeding every expectation, from
+            arrival to departure
+          </p>
+        </div>
+        <div class="pillar reveal-up" data-delay="2">
+          <div class="pillar-icon">
+            <svg
+              viewBox="0 0 36 36"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.4"
+              stroke-linecap="round"
+            >
+              <path d="M18 2 L18 34 M2 18 L34 18" />
+              <path d="M7 7 L29 29 M29 7 L7 29" />
+              <circle cx="18" cy="18" r="4" />
+            </svg>
+          </div>
+          <h3>Bespoke Events</h3>
+          <p>
+            Tailored entirely around your vision — no templates, no shortcuts,
+            only perfection
+          </p>
+        </div>
+        <div class="pillar reveal-up" data-delay="3">
+          <div class="pillar-icon">
+            <svg
+              viewBox="0 0 28 36"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.4"
+              stroke-linecap="round"
+            >
+              <path
+                d="M14 34 C14 34 2 22 2 12 A12 12 0 0 1 26 12 C26 22 14 34 14 34Z"
+              />
+              <circle cx="14" cy="12" r="4" />
+            </svg>
+          </div>
+          <h3>Caribbean Setting</h3>
+          <p>
+            Sail the legendary turquoise waters of Cancún's breathtaking
+            coastline
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ REVEAL WORD ═══════════ -->
+    <section class="reveal-word" id="revealWord">
+      <div class="reveal-word-inner">
+        <span class="sec-label light">A MOMENT LIKE NO OTHER</span>
+        <h2
+          class="rw-text"
+          id="rwText"
+          data-word-desktop="UNFORGETTABLE"
+          data-word-mobile="MAGIC"
+        ></h2>
+        <p class="rw-hint">Hover over each letter</p>
+      </div>
+    </section>
+
+    <!-- ═══════════ EXPERIENCES (Sticky Scroll) ═══════════ -->
+    <section class="experiences" id="experiences">
+      <!-- This tall wrapper drives the scroll distance (5 × 90vh) -->
+      <div class="exp-scroll-driver">
+        <!-- This element sticks while user scrolls through the driver -->
+        <div class="exp-sticky-pin">
+          <!-- LEFT: Fixed panel — header + changing text -->
+          <div class="exp-left-panel">
+            <div class="exp-panel-header">
+              <span class="sec-label">CURATED MOMENTS</span>
+              <h2 class="exp-main-title">
+                Experiences<br />Crafted <em>For You</em>
+              </h2>
+            </div>
+
+            <div class="exp-texts">
+              <div class="exp-text is-active" data-exp="0">
+                <span class="exp-num">01</span>
+                <span class="exp-cat">Celebration</span>
+                <h3>Weddings at Sea</h3>
+                <p>
+                  Say "I do" surrounded by the azure Caribbean. Our team handles
+                  every detail — florals, ceremony, gourmet catering and music —
+                  so you live every second of your perfect day.
+                </p>
+                <a href="#contact" class="exp-link"
+                  >Plan Your Wedding <span>→</span></a
+                >
+              </div>
+              <div class="exp-text" data-exp="1">
+                <span class="exp-num">02</span>
+                <span class="exp-cat">Celebration</span>
+                <h3>Bachelorette Parties</h3>
+                <p>
+                  The ultimate bachelorette experience — champagne, music, the
+                  open sea and the women who matter most. An unforgettable last
+                  chapter before forever begins.
+                </p>
+                <a href="#contact" class="exp-link"
+                  >Celebrate in Style <span>→</span></a
+                >
+              </div>
+              <div class="exp-text" data-exp="2">
+                <span class="exp-num">03</span>
+                <span class="exp-cat">Romance</span>
+                <h3>Marriage Proposals</h3>
+                <p>
+                  A sunset, the sea, and the love of your life. We craft the
+                  perfect setting for the most important question you'll ever
+                  ask — and make sure the answer is unforgettable.
+                </p>
+                <a href="#contact" class="exp-link"
+                  >Plan the Proposal <span>→</span></a
+                >
+              </div>
+              <div class="exp-text" data-exp="3">
+                <span class="exp-num">04</span>
+                <span class="exp-cat">Romance</span>
+                <h3>Romantic Dinner</h3>
+                <p>
+                  A private table under the stars, the sound of waves, and a
+                  gourmet menu crafted for two. Romance elevated to the
+                  extraordinary, drifting through the Caribbean at sunset.
+                </p>
+                <a href="#contact" class="exp-link"
+                  >Reserve Your Table <span>→</span></a
+                >
+              </div>
+              <div class="exp-text" data-exp="4">
+                <span class="exp-num">05</span>
+                <span class="exp-cat">Events</span>
+                <h3>Luxury Events &amp; Parties</h3>
+                <p>
+                  Corporate events, milestone birthdays, exclusive private
+                  parties — Tridente transforms any occasion into a legendary
+                  maritime celebration with world-class service.
+                </p>
+                <a href="#contact" class="exp-link"
+                  >Plan Your Event <span>→</span></a
+                >
+              </div>
+            </div>
+
+            <!-- Progress nav lines -->
+            <div class="exp-nav-lines">
+              <button
+                class="exp-nav-item is-active"
+                data-goto="0"
+                aria-label="Weddings at Sea"
+              >
+                <span></span>
+              </button>
+              <button
+                class="exp-nav-item"
+                data-goto="1"
+                aria-label="Bachelorette Parties"
+              >
+                <span></span>
+              </button>
+              <button
+                class="exp-nav-item"
+                data-goto="2"
+                aria-label="Marriage Proposals"
+              >
+                <span></span>
+              </button>
+              <button
+                class="exp-nav-item"
+                data-goto="3"
+                aria-label="Romantic Dinner"
+              >
+                <span></span>
+              </button>
+              <button
+                class="exp-nav-item"
+                data-goto="4"
+                aria-label="Luxury Events & Parties"
+              >
+                <span></span>
+              </button>
+            </div>
+          </div>
+
+          <!-- RIGHT: Full-height photo panel -->
+          <div class="exp-right-panel">
+            <div class="exp-photo is-active">
+              <img
+                src="imagen/Services/Gemini_Generated_Image_gxecu5gxecu5gxec%20copia.jpg"
+                alt="Bodas en el Mar"
+                loading="lazy"
+              />
+            </div>
+            <div class="exp-photo">
+              <img
+                src="imagen/Services/Gemini_Generated_Image_a8bdwca8bdwca8bd.png"
+                alt="Despedida de Soltera"
+                loading="lazy"
+              />
+            </div>
+            <div class="exp-photo">
+              <img
+                src="imagen/Services/Gemini_Generated_Image_eamo19eamo19eamo.png"
+                alt="Pedida de Mano"
+                loading="lazy"
+              />
+            </div>
+            <div class="exp-photo">
+              <img
+                src="imagen/galery/two-wine-glasses-yacht-sunset.jpg"
+                alt="Cena Romántica"
+                loading="lazy"
+              />
+            </div>
+            <div class="exp-photo">
+              <img
+                src="imagen/Services/Gemini_Generated_Image_18wbdt18wbdt18wb%20copia.png"
+                alt="Eventos de Lujo"
+                loading="lazy"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ STATS / ABOUT ═══════════ -->
+    <section class="stats" id="about">
+      <div class="stats-bg">
+        <img
+          src="imagen/Services/Gemini_Generated_Image_4v4br4v4br4v4br4%20copia.png"
+          alt="Luxury Yacht at Sunset"
+          loading="lazy"
+        />
+        <div class="stats-veil"></div>
+      </div>
+      <div class="stats-body">
+        <div class="stats-left reveal-up">
+          <span class="sec-label light">THE TRIDENTE STANDARD</span>
+          <h2 class="stats-title">Numbers That <em>Speak</em></h2>
+          <div class="stats-grid">
+            <div class="stat-item reveal-up">
+              <div class="stat-val">
+                <span class="counter" data-target="500">0</span><i>+</i>
+              </div>
+              <div class="stat-name">Celebrations Crafted</div>
+            </div>
+            <div class="stat-item reveal-up" data-delay="1">
+              <div class="stat-val">
+                <span class="counter" data-target="8">0</span>
+              </div>
+              <div class="stat-name">Luxury Yachts</div>
+            </div>
+            <div class="stat-item reveal-up" data-delay="2">
+              <div class="stat-val">
+                <span class="counter" data-target="100">0</span><i>%</i>
+              </div>
+              <div class="stat-name">Client Satisfaction</div>
+            </div>
+            <div class="stat-item reveal-up" data-delay="3">
+              <div class="stat-val">
+                <span class="counter" data-target="7">0</span>
+              </div>
+              <div class="stat-name">Years of Excellence</div>
+            </div>
+          </div>
+        </div>
+        <div class="stats-right reveal-up" data-delay="2">
+          <h3>Not just a yacht.<br /><em>An experience.</em></h3>
+          <p>
+            Tridente Experience was born from a single belief: that the sea
+            should be the setting for life's most extraordinary chapters.
+          </p>
+          <p>
+            We combine a meticulously curated fleet with an obsessive attention
+            to detail and a team devoted to turning your vision into an
+            unforgettable reality.
+          </p>
+          <p class="stats-credo">
+            Every celebration we craft is unique. Because you are.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ FLEET ═══════════ -->
+    <section class="fleet" id="fleet">
+      <div class="sec-head light">
+        <span class="sec-label">OUR FLEET</span>
+        <h2>Choose Your <em>Vessel</em></h2>
+        <p>
+          Each yacht in our fleet is a masterpiece of design and engineering,
+          offering a unique backdrop for your luxury experience
+        </p>
+      </div>
+
+      <div class="fleet-grid">
+        <div class="yacht-card reveal-up">
+          <img
+            src="imagen/contenido/DJI_0133.jpg"
+            alt="Eclipse"
+            loading="lazy"
+          />
+          <span class="yacht-badge">FLAGSHIP</span>
+          <div class="yacht-img-overlay"></div>
+          <div class="yacht-hover-caption">
+            <h4>Eclipse</h4>
+            <span>65 ft &middot; Motor Yacht &middot; Up to 20 guests</span>
+            <a href="#contact" class="yacht-cta" data-yacht="Eclipse"
+              >Reserve This Yacht <span>→</span></a
+            >
+          </div>
+        </div>
+
+        <div class="yacht-card reveal-up" data-delay="1">
+          <img
+            src="imagen/contenido/DJI_0102.jpg"
+            alt="Poseidon"
+            loading="lazy"
+          />
+          <div class="yacht-img-overlay"></div>
+          <div class="yacht-hover-caption">
+            <h4>Poseidon</h4>
+            <span>52 ft &middot; Sailing Yacht &middot; Up to 14 guests</span>
+            <a href="#contact" class="yacht-cta" data-yacht="Poseidon"
+              >Reserve This Yacht <span>→</span></a
+            >
+          </div>
+        </div>
+
+        <div class="yacht-card reveal-up" data-delay="2">
+          <img
+            src="imagen/contenido/IMG-20250414-WA0147.jpg"
+            alt="Neptune"
+            loading="lazy"
+          />
+          <div class="yacht-img-overlay"></div>
+          <div class="yacht-hover-caption">
+            <h4>Neptune</h4>
+            <span>45 ft &middot; Sport Cruiser &middot; Up to 10 guests</span>
+            <a href="#contact" class="yacht-cta" data-yacht="Neptune"
+              >Reserve This Yacht <span>→</span></a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ LOGISTICS ═══════════ -->
+    <section class="logistics" id="logistics">
+      <div class="sec-head">
+        <span class="sec-label">THE EXPERIENCE</span>
+        <h2>How It <em>Works</em></h2>
+        <p>
+          Everything is arranged before you step aboard — here's what every
+          Tridente experience includes and the practical details worth knowing.
+        </p>
+      </div>
+
+      <div class="logistics-grid">
+        <div class="logi-item reveal-up">
+          <div class="logi-icon">
+            <svg
+              viewBox="0 0 24 36"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.4"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M5 2 H19 L16 16 A4 4 0 0 1 8 16 L5 2 Z" />
+              <path d="M12 20 V30" />
+              <path d="M7 34 H17" />
+            </svg>
+          </div>
+          <h3>Catering &amp; Open Bar</h3>
+          <p>Gourmet menu and premium drinks included on every booking</p>
+        </div>
+
+        <div class="logi-item reveal-up" data-delay="1">
+          <div class="logi-icon">
+            <svg
+              viewBox="0 0 36 36"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.4"
+              stroke-linecap="round"
+            >
+              <circle cx="18" cy="18" r="13" />
+              <circle cx="18" cy="18" r="4" />
+              <path
+                d="M18 5 V11 M18 25 V31 M5 18 H11 M25 18 H31 M8.2 8.2 L12.4 12.4 M23.6 23.6 L27.8 27.8 M27.8 8.2 L23.6 12.4 M12.4 23.6 L8.2 27.8"
+              />
+            </svg>
+          </div>
+          <h3>Dedicated Crew</h3>
+          <p>Certified captain and crew committed to your safety and comfort</p>
+        </div>
+
+        <div class="logi-item reveal-up" data-delay="2">
+          <div class="logi-icon">
+            <svg
+              viewBox="0 0 36 36"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.4"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <circle cx="18" cy="18" r="15" />
+              <path d="M18 9 V18 L25 22" />
+            </svg>
+          </div>
+          <h3>Flexible Duration</h3>
+          <p>Every experience is timed around the occasion, not the clock</p>
+        </div>
+
+        <div class="logi-item reveal-up" data-delay="3">
+          <div class="logi-icon">
+            <svg
+              viewBox="0 0 44 30"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.4"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <circle cx="15" cy="8" r="5" />
+              <path d="M4 28 C4 19 9 15 15 15 C21 15 26 19 26 28" />
+              <circle cx="31" cy="10" r="4" />
+              <path d="M23 28 C23 21 27 18 31 18 C35 18 40 21 40 28" />
+            </svg>
+          </div>
+          <h3>Guest Capacity</h3>
+          <p>
+            From intimate proposals to groups of thirty, every yacht fits your
+            party
+          </p>
+        </div>
+
+        <div class="logi-item reveal-up">
+          <div class="logi-icon">
+            <svg
+              viewBox="0 0 40 30"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.4"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <circle cx="15" cy="12" r="7" />
+              <path
+                d="M25 20 C29 20 32 23 32 26 C32 27 31.5 27.5 30.5 27.5 H12 C8 27.5 6 25 6 22 C6 19 8.5 17 11.5 17 C12.5 14 15 12 18 12 C21.5 12 24.5 14.5 25 18"
+              />
+            </svg>
+          </div>
+          <h3>Weather-Safe Booking</h3>
+          <p>Free rescheduling whenever conditions aren't safe to sail</p>
+        </div>
+
+        <div class="logi-item reveal-up" data-delay="1">
+          <div class="logi-icon">
+            <svg
+              viewBox="0 0 40 32"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.4"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path
+                d="M4 10 H12 L15 5 H25 L28 10 H36 A2 2 0 0 1 38 12 V26 A2 2 0 0 1 36 28 H4 A2 2 0 0 1 2 26 V12 A2 2 0 0 1 4 10 Z"
+              />
+              <circle cx="20" cy="19" r="7" />
+            </svg>
+          </div>
+          <h3>Photography Available</h3>
+          <p>
+            Add professional photo or video coverage to capture every moment
+          </p>
+        </div>
+      </div>
+
+      <div class="logistics-info info-list reveal-up" data-delay="2">
+        <div class="info-row">
+          <span>Departure</span>
+          <em>Puerto de Cancún, México</em>
+        </div>
+        <div class="info-row">
+          <span>Duration</span>
+          <em>3 – 6 hours, tailored to your experience</em>
+        </div>
+        <div class="info-row">
+          <span>Capacity</span>
+          <em>Up to 30 guests, depending on the yacht</em>
+        </div>
+        <div class="info-row">
+          <span>Weather</span>
+          <em>Full rescheduling flexibility, no extra cost</em>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ INK REVEAL QUOTE ═══════════ -->
+    <section class="ink-quote" id="inkQuote">
+      <img
+        src="imagen/DJI_0161.jpg"
+        alt="Aerial view of a yacht sailing the Caribbean"
+        class="ink-quote-img"
+        loading="lazy"
+      />
+      <canvas class="ink-quote-canvas" id="inkCanvas"></canvas>
+      <div class="ink-quote-veil"></div>
+      <div class="ink-quote-content">
+        <span class="sec-label light">A MOMENT, FOREVER</span>
+        <p class="ink-quote-text">
+          The sea keeps no secrets —<br />
+          only <em>memories worth a lifetime.</em>
+        </p>
+      </div>
+      <span class="ink-quote-hint">Move your cursor to reveal</span>
+    </section>
+
+    <!-- ═══════════ GALLERY ═══════════ -->
+    <section class="gallery" id="gallery">
+      <div class="sec-head">
+        <span class="sec-label">CAPTURED MOMENTS</span>
+        <h2>A Glimpse of <em>the Experience</em></h2>
+        <p>Hover to explore — click to immerse yourself in the moment</p>
+      </div>
+
+      <!-- Expandable accordion gallery (adapted from 21st.dev) -->
+      <div class="acc-wrapper">
+        <div class="acc-gallery" id="accGallery">
+          <div class="acc-item">
+            <img
+              src="imagen/contenido/DJI_0133.jpg"
+              alt="Our Fleet in Cancun"
+              loading="lazy"
+            />
+            <div class="acc-overlay"></div>
+            <span class="acc-v-label">Nuestra Flota</span>
+            <div class="acc-label">
+              <span class="acc-tag">Cancún · Caribbean</span>
+              <span class="acc-name">The Caribbean<br />in Full Glory</span>
+            </div>
+          </div>
+
+          <div class="acc-item">
+            <img
+              src="imagen/Services/Gemini_Generated_Image_eamo19eamo19eamo.png"
+              alt="Proposal at Sea"
+              loading="lazy"
+            />
+            <div class="acc-overlay"></div>
+            <span class="acc-v-label">Pedidas de Mano</span>
+            <div class="acc-label">
+              <span class="acc-tag">Romance</span>
+              <span class="acc-name">The Perfect<br />Proposal</span>
+            </div>
+          </div>
+
+          <div class="acc-item">
+            <img
+              src="imagen/Services/Gemini_Generated_Image_a8bdwca8bdwca8bd.png"
+              alt="Bachelorette Party"
+              loading="lazy"
+            />
+            <div class="acc-overlay"></div>
+            <span class="acc-v-label">Despedidas de Soltera</span>
+            <div class="acc-label">
+              <span class="acc-tag">Celebration</span>
+              <span class="acc-name">Unforgettable<br />Bachelorette</span>
+            </div>
+          </div>
+
+          <div class="acc-item">
+            <img
+              src="imagen/Services/Gemini_Generated_Image_gxecu5gxecu5gxec%20copia.jpg"
+              alt="Romantic Sunset"
+              loading="lazy"
+            />
+            <div class="acc-overlay"></div>
+            <span class="acc-v-label">Cena Romántica</span>
+            <div class="acc-label">
+              <span class="acc-tag">Romance</span>
+              <span class="acc-name">Golden Hour<br />Together</span>
+            </div>
+          </div>
+
+          <div class="acc-item">
+            <img
+              src="imagen/Services/Gemini_Generated_Image_4v4br4v4br4v4br4%20copia.png"
+              alt="Luxury Yacht at Sunset"
+              loading="lazy"
+            />
+            <div class="acc-overlay"></div>
+            <span class="acc-v-label">Eventos de Lujo</span>
+            <div class="acc-label">
+              <span class="acc-tag">Luxury</span>
+              <span class="acc-name">Where the Sky<br />Meets the Sea</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Lightbox -->
+      <div class="lightbox" id="lightbox">
+        <div class="lb-backdrop" id="lbBackdrop"></div>
+        <div class="lb-frame">
+          <button class="lb-close" id="lbClose">✕</button>
+          <img src="" alt="" id="lbImg" />
+          <button class="lb-nav lb-prev" id="lbPrev">‹</button>
+          <button class="lb-nav lb-next" id="lbNext">›</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ TESTIMONIALS ═══════════ -->
+    <section class="testimonials">
+      <div class="testimonials-inner">
+        <span class="sec-label light">STORIES FROM THE SEA</span>
+        <div class="testi-track" id="testiTrack">
+          <div class="testi active">
+            <div class="testi-stars">★ ★ ★ ★ ★</div>
+            <blockquote>
+              "The most magical day of our lives. Every detail was perfect — the
+              florals, the music, the golden sunset. Tridente turned our dream
+              into reality on the sea."
+            </blockquote>
+            <cite>— Mariana &amp; Carlos · Wedding, Cancún 2024</cite>
+          </div>
+          <div class="testi">
+            <div class="testi-stars">★ ★ ★ ★ ★</div>
+            <blockquote>
+              "My proposal was exactly as I imagined — and even more
+              breathtaking. The crew was impeccable. She said yes before I could
+              even finish the question."
+            </blockquote>
+            <cite>— Rodrigo M. · Proposal, Cancún 2024</cite>
+          </div>
+          <div class="testi">
+            <div class="testi-stars">★ ★ ★ ★ ★</div>
+            <blockquote>
+              "Our bachelorette party was absolutely legendary. Incredible
+              yacht, flawless service, a crew that made us feel like royalty.
+              Every single one of us said it was the best day of our lives."
+            </blockquote>
+            <cite>— Sofía &amp; Friends · Bachelorette, Cancún 2025</cite>
+          </div>
+        </div>
+        <div class="testi-nav">
+          <button id="tPrev" aria-label="Anterior">←</button>
+          <div class="testi-dots" id="testiDots"></div>
+          <button id="tNext" aria-label="Siguiente">→</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ FAQ ═══════════ -->
+    <section class="faq" id="faq">
+      <div class="sec-head">
+        <span class="sec-label">GOOD TO KNOW</span>
+        <h2>Frequently Asked <em>Questions</em></h2>
+        <p>Everything you need to know before you set sail with Tridente</p>
+      </div>
+
+      <div class="faq-list reveal-up">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>What happens if the weather isn't good on our date?</span>
+            <i class="faq-icon"></i>
+          </button>
+          <div class="faq-a">
+            <p>
+              Guest safety comes first. If conditions aren't safe to sail, we
+              offer a free reschedule to a new date at no extra cost — no
+              cancellation fees.
+            </p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>Do I need to pay a deposit to book?</span>
+            <i class="faq-icon"></i>
+          </button>
+          <div class="faq-a">
+            <p>
+              Yes, a deposit secures your date and yacht. Our team will share
+              the exact amount and payment options once we send your
+              personalized proposal.
+            </p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>How many guests can each yacht hold?</span>
+            <i class="faq-icon"></i>
+          </button>
+          <div class="faq-a">
+            <p>
+              Capacity depends on the yacht, from intimate proposals for two up
+              to 30 guests for larger celebrations. Check the Fleet section or
+              tell us your guest count and we'll recommend the right vessel.
+            </p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>What's included in the price?</span>
+            <i class="faq-icon"></i>
+          </button>
+          <div class="faq-a">
+            <p>
+              Every booking includes a certified captain, dedicated crew,
+              catering and open bar. See the "How It Works" section above for
+              the full breakdown, and ask us about add-ons like photography or
+              decor.
+            </p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>Is it safe? Are there life jackets on board?</span>
+            <i class="faq-icon"></i>
+          </button>
+          <div class="faq-a">
+            <p>
+              Absolutely. All our yachts carry life jackets for every guest and
+              are operated by licensed, experienced captains who put safety
+              first at every stage of the experience.
+            </p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>Can we bring our own alcohol or catering?</span>
+            <i class="faq-icon"></i>
+          </button>
+          <div class="faq-a">
+            <p>
+              Our open bar and gourmet catering are included in every booking.
+              If you have a special request — a signature cocktail, a specific
+              cake, dietary needs — just let us know and we'll arrange it.
+            </p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>How flexible is the schedule?</span>
+            <i class="faq-icon"></i>
+          </button>
+          <div class="faq-a">
+            <p>
+              Experiences typically run 3 to 6 hours depending on the occasion.
+              We build the itinerary around your plans — sunrise, sunset, or
+              anything in between.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ CONTACT ═══════════ -->
+    <section class="contact" id="contact">
+      <div class="contact-wrap">
+        <div class="contact-info reveal-up">
+          <span class="sec-label light">BEGIN YOUR JOURNEY</span>
+          <h2>Let's Create <em>Your Story</em></h2>
+          <p>
+            Tell us about your dream experience and our team will craft a
+            personalized proposal within 24 hours. No two celebrations are the
+            same at Tridente.
+          </p>
+          <div class="info-list">
+            <div class="info-row">
+              <span>WhatsApp</span>
+              <a href="https://wa.me/529981234567">+52 998 123 4567</a>
+            </div>
+            <div class="info-row">
+              <span>Email</span>
+              <a href="mailto:info@tridenteexperience.com"
+                >info@tridenteexperience.com</a
+              >
+            </div>
+            <div class="info-row">
+              <span>Location</span>
+              <em>Puerto de Cancún, México</em>
+            </div>
+          </div>
+          <div class="social-row">
+            <a href="#" class="soc-link">Instagram</a>
+            <a href="#" class="soc-link">Facebook</a>
+            <a href="#" class="soc-link">TikTok</a>
+          </div>
+        </div>
+
+        <form
+          class="contact-form reveal-up"
+          id="contactForm"
+          novalidate
+          data-delay="1"
+        >
+          <div class="form-row">
+            <div class="field">
+              <input type="text" id="fn" name="name" placeholder=" " required />
+              <label for="fn">Your Name</label>
+            </div>
+            <div class="field">
+              <input
+                type="email"
+                id="fe"
+                name="email"
+                placeholder=" "
+                required
+              />
+              <label for="fe">Email Address</label>
+            </div>
+          </div>
+          <div class="field">
+            <input type="tel" id="fp" name="phone" placeholder=" " />
+            <label for="fp">Phone / WhatsApp</label>
+          </div>
+          <div class="form-row">
+            <div class="field field-select">
+              <select id="ft" name="type" required>
+                <option value="" disabled selected></option>
+                <option>Wedding at Sea</option>
+                <option>Bachelorette Party</option>
+                <option>Marriage Proposal</option>
+                <option>Romantic Dinner</option>
+                <option>Luxury Event / Party</option>
+                <option>Corporate Event</option>
+                <option>Other Experience</option>
+              </select>
+              <label for="ft">Type of Experience</label>
+            </div>
+            <div class="field field-select">
+              <select id="fy" name="yacht">
+                <option value="" disabled selected></option>
+                <option>Eclipse</option>
+                <option>Poseidon</option>
+                <option>Neptune</option>
+                <option>No Preference</option>
+              </select>
+              <label for="fy">Preferred Yacht</label>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="field">
+              <input type="date" id="fd" name="date" placeholder=" " />
+              <label for="fd">Preferred Date</label>
+            </div>
+            <div class="field">
+              <input
+                type="number"
+                id="fg"
+                name="guests"
+                placeholder=" "
+                min="1"
+                max="100"
+              />
+              <label for="fg">Number of Guests</label>
+            </div>
+          </div>
+          <div class="field">
+            <textarea
+              id="fm"
+              name="message"
+              rows="4"
+              placeholder=" "
+            ></textarea>
+            <label for="fm">Tell Us Your Vision</label>
+          </div>
+          <button type="submit" class="btn-submit">
+            Send Your Request <span>→</span>
+          </button>
+          <p class="form-note">Our team responds within 24 hours</p>
+        </form>
+      </div>
+    </section>
+
+    <!-- ═══════════ FOOTER ═══════════ -->
+    <footer class="footer">
+      <div class="footer-body">
+        <div class="footer-brand">
+          <img src="imagen/logo.png" alt="Tridente Experience" />
+          <p>TRIDENTE EXPERIENCE</p>
+          <small>Luxury Yacht Experiences · Cancún, México</small>
+        </div>
+        <div class="footer-cols">
+          <div>
+            <h4>Experiences</h4>
+            <ul>
+              <li><a href="#experiences">Weddings at Sea</a></li>
+              <li><a href="#experiences">Bachelorette Parties</a></li>
+              <li><a href="#experiences">Marriage Proposals</a></li>
+              <li><a href="#experiences">Romantic Dinners</a></li>
+              <li><a href="#experiences">Luxury Events</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Company</h4>
+            <ul>
+              <li><a href="#about">About Us</a></li>
+              <li><a href="#fleet">Our Fleet</a></li>
+              <li><a href="#gallery">Gallery</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Connect</h4>
+            <ul>
+              <li><a href="#">Instagram</a></li>
+              <li><a href="#">Facebook</a></li>
+              <li><a href="#">TikTok</a></li>
+              <li><a href="mailto:info@tridenteexperience.com">Email</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 Tridente Experience. All rights reserved.</p>
+        <p>Crafted with passion · Cancún, México</p>
+      </div>
+    </footer>
+
+    <!-- WhatsApp float -->
+    <a
+      href="https://wa.me/529981234567"
+      class="wa-float"
+      target="_blank"
+      rel="noopener"
+      aria-label="Chat on WhatsApp"
+    >
+      <svg viewBox="0 0 24 24" fill="currentColor">
+        <path
+          d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"
+        />
+      </svg>
+    </a>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
