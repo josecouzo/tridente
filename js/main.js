@@ -79,7 +79,7 @@
     };
     animateRing();
 
-    const hoverEls = 'a, button, .yacht-card, .acc-item, .exp-nav-item, .hs-dot';
+    const hoverEls = 'a, button, .yacht-card, .acc-item, .exp-nav-item, .hs-dot, .pkg-card';
     $$(hoverEls).forEach(el => {
       el.addEventListener('mouseenter', () => ring.classList.add('is-hover'));
       el.addEventListener('mouseleave', () => ring.classList.remove('is-hover'));
@@ -542,6 +542,23 @@
   })();
 
   /* ══════════════════════════════════════
+     WHATSAPP — fuente única de verdad
+  ══════════════════════════════════════ */
+  // TODO(cliente): reemplazar por el número real (formato: 52 + 10 dígitos, sin espacios ni +)
+  const WHATSAPP_NUMBER = '529981234567';
+
+  function buildWaLink(message) {
+    return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+  }
+
+  (function initWaLinksSync() {
+    const genericMsg = '¡Hola! Quiero información sobre Tridente Experience 🛥️';
+    $$('.wa-static-link').forEach(a => {
+      a.href = buildWaLink(genericMsg);
+    });
+  })();
+
+  /* ══════════════════════════════════════
      CONTACT FORM
   ══════════════════════════════════════ */
   (function initForm() {
@@ -558,23 +575,17 @@
 
     form.addEventListener('submit', e => {
       e.preventDefault();
-      const btn = form.querySelector('.btn-submit');
-      const originalHTML = btn.innerHTML;
-
-      btn.innerHTML = 'Sending<span>...</span>';
-      btn.disabled = true;
-
-      setTimeout(() => {
-        btn.innerHTML = 'Message Sent! <span>✓</span>';
-        btn.style.background = '#2d8a4e';
-        setTimeout(() => {
-          btn.innerHTML = originalHTML;
-          btn.style.background = '';
-          btn.disabled = false;
-          form.reset();
-          selects.forEach(sel => sel.classList.remove('has-value'));
-        }, 3000);
-      }, 1400);
+      const data = Object.fromEntries(new FormData(form).entries());
+      const lines = [
+        '¡Hola! Quiero cotizar una experiencia con Tridente 🛥️',
+        data.name && `Nombre: ${data.name}`,
+        data.type && `Tipo: ${data.type}`,
+        data.yacht && `Yate: ${data.yacht}`,
+        data.date && `Fecha: ${data.date}`,
+        data.guests && `Invitadas: ${data.guests}`,
+        data.message && `Detalles: ${data.message}`,
+      ].filter(Boolean);
+      window.open(buildWaLink(lines.join('\n')), '_blank', 'noopener');
     });
   })();
 
@@ -589,6 +600,20 @@
       cta.addEventListener('click', () => {
         yachtSelect.value = cta.dataset.yacht;
         yachtSelect.dispatchEvent(new Event('change'));
+      });
+    });
+  })();
+
+  /* ══════════════════════════════════════
+     PACKAGE CTA — WhatsApp deep-link per paquete
+  ══════════════════════════════════════ */
+  (function initPackageCta() {
+    $$('.pkg-cta[data-package]').forEach(cta => {
+      cta.addEventListener('click', e => {
+        e.preventDefault();
+        const pkg = cta.dataset.package;
+        const msg = `¡Hola! Me interesa el paquete "${pkg}" para mi despedida de soltera. ¿Me pueden dar más info? 🎉`;
+        window.open(buildWaLink(msg), '_blank', 'noopener');
       });
     });
   })();
@@ -630,7 +655,7 @@
     const ctx = canvas.getContext('2d');
     if (!ctx) return;
 
-    const maskColor = [76, 172, 163]; // --navy, matches section background
+    const maskColor = [14, 158, 147]; // --turquoise-deep, matches section background
     const brushSize = 280;
     const lifetime = 900;
     const rStart = 20;
